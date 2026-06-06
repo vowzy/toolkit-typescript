@@ -1,0 +1,47 @@
+{
+  "name": "@toolkit/sdk",
+  "version": "0.1.0",
+  "description": "Reference TypeScript SDK for the Toolkit self-hosted auth & licensing platform (isomorphic: Node 18+ / browser).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@noble/ciphers": "^1.2.1",
+    "@noble/curves": "^1.8.1",
+    "@noble/hashes": "^1.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "typescript": "^5.7.3"
+  },
+  "keywords": [
+    "auth",
+    "licensing",
+    "paseto",
+    "ed25519",
+    "x25519",
+    "hwid",
+    "keyauth"
+  ],
+  "license": "MIT",
+  "sideEffects": false
+}
